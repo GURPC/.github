@@ -24,7 +24,7 @@ Together, we are building a future where research is not limited to a select few
 
 ## 🌐 Connect With Us
 📧 Email: [gurpc@green.edu.bd](mailto:gurpc@green.edu.bd)  
-🌍 Website: loading  
+🌍 Website: [gurpc.green.edu.bd](https://gurpc.green.edu.bd/) 
 📱 Social Media: [Facebook]([https://www.facebook.com/GreenUniversityComputerClub](https://www.facebook.com/gurpc.gub) | 
 [LinkedIn](https://www.linkedin.com/company/greenuniversitycomputerclub](https://www.linkedin.com/company/gurpc/)
 
